@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/*
+Disallow: /*?*
+
+# Host
+Host: https://dhruvi-dev.vercel.app/
+
+# Sitemaps
+Sitemap: https://dhruvi-dev.vercel.app/sitemap.xml
